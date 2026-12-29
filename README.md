@@ -1,3 +1,5 @@
+Last updated: 2026-12-21
+
 # مكتبة pymediaroom للغة APL
 
 مكتبة pymediaroom للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pymediaroom`.
